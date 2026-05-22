@@ -1,0 +1,15 @@
+node_modules/
+.env
+*.log
+
+dist/
+coverage/
+.idea/
+.vscode/
+.DS_Store
+*.pem
+*.key
+*.crt
+*.pfx
+*.cer
+*.csr   
